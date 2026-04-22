@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show *)",
+      "Bash(python main.py)",
+      "Bash(set PYTHONIOENCODING=utf-8)",
+      "Bash(python -X utf8 main.py)",
+      "Bash(python -c \"import sys; sys.stdout.reconfigure\\(encoding='utf-8'\\); exec\\(open\\('main.py'\\).read\\(\\)\\)\")",
+      "Bash(PYTHONIOENCODING=utf-8 python -X utf8 main.py)",
+      "Bash(export PYTHONIOENCODING=utf-8)",
+      "Bash(python main.py --test-news)",
+      "Bash(python main.py --test-send)"
+    ]
+  }
+}

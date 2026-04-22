@@ -1,0 +1,30 @@
+# PushPlus 配置
+# 微信搜索并关注"PushPlus"公众号，点击"我的"->"一键复制"获取token
+pushplus:
+  token: "7772cb44bfa3459e9aee0229897ae9fa"
+
+# 定时任务配置
+scheduler:
+  hour: 9
+  minute: 0
+
+# 新闻源配置
+news:
+  sources:
+    - name: "TechCrunch AI"
+      url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+    - name: "VentureBeat AI"
+      url: "https://venturebeat.com/category/ai/feed/"
+    - name: "MIT Tech Review"
+      url: "https://www.technologyreview.com/feed/"
+    - name: "The Verge AI"
+      url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    - name: "ArXiv cs.AI"
+      url: "https://arxiv.org/rss/cs.AI"
+
+  # 每次推送的新闻数量
+  max_items: 10
+
+# 应用配置
+app:
+  timezone: "Asia/Shanghai"
